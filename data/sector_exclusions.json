@@ -1,0 +1,130 @@
+{
+  "version": "1.0",
+  "standard": "AAOIFI",
+  "description": "Mapping of business sectors and activities that are prohibited (haram) in Islamic finance",
+  "categories": {
+    "conventional_financial_services": {
+      "description": "Interest-based financial services",
+      "prohibited": true,
+      "reason": "Riba (interest/usury) is explicitly prohibited in Islam",
+      "sectors": [
+        "Banks",
+        "Investment Banking",
+        "Consumer Finance",
+        "Conventional Insurance",
+        "Credit Card Companies",
+        "Mortgage Companies"
+      ],
+      "keywords": [
+        "bank",
+        "banking",
+        "insurance",
+        "mortgage",
+        "loan",
+        "credit"
+      ],
+      "notes": "Islamic banking and Takaful (Islamic insurance) are permissible alternatives"
+    },
+    "alcohol": {
+      "description": "Alcohol production, distribution, and sale",
+      "prohibited": true,
+      "reason": "Alcohol (khamr) is prohibited in Islam",
+      "sectors": [
+        "Brewers",
+        "Distillers & Vintners",
+        "Wine Producers",
+        "Liquor Stores"
+      ],
+      "keywords": [
+        "alcohol",
+        "beer",
+        "wine",
+        "liquor",
+        "brewery",
+        "distillery"
+      ],
+      "notes": "Even small involvement in alcohol business makes a company non-compliant"
+    },
+    "tobacco": {
+      "description": "Tobacco and cigarette production",
+      "prohibited": true,
+      "reason": "Tobacco is harmful (dharar) and many scholars consider it haram",
+      "sectors": ["Tobacco", "Cigarette Manufacturing"],
+      "keywords": ["tobacco", "cigarette", "cigar"],
+      "notes": "While debated by some scholars, majority opinion considers tobacco haram"
+    },
+    "gambling": {
+      "description": "Gambling, gaming, and games of chance",
+      "prohibited": true,
+      "reason": "Maisir (gambling) is prohibited in Islam",
+      "sectors": [
+        "Casinos & Gaming",
+        "Gambling",
+        "Lottery Operations",
+        "Betting Companies"
+      ],
+      "keywords": ["casino", "gambling", "lottery", "betting", "gaming"],
+      "notes": "All forms of games of chance and gambling are prohibited"
+    },
+    "pork": {
+      "description": "Pork production and pork-related products",
+      "prohibited": true,
+      "reason": "Pork is explicitly prohibited (haram) in Islam",
+      "sectors": [
+        "Pig Farming",
+        "Pork Processing",
+        "Meat & Meat Products (with pork)"
+      ],
+      "keywords": ["pork", "pig", "swine", "ham", "bacon"],
+      "notes": "Any involvement in pork products makes a company non-compliant"
+    },
+    "adult_entertainment": {
+      "description": "Adult entertainment and pornography",
+      "prohibited": true,
+      "reason": "Violates Islamic principles of modesty and morality",
+      "sectors": ["Adult Entertainment", "Pornography", "Strip Clubs"],
+      "keywords": ["adult entertainment", "pornography", "strip club"],
+      "notes": "All forms of adult entertainment are prohibited"
+    },
+    "weapons": {
+      "description": "Weapons manufacturing (context-dependent)",
+      "prohibited": false,
+      "prohibited_context": true,
+      "reason": "Weapons for defense are permissible, but production for oppression is not",
+      "sectors": ["Defense", "Weapons Manufacturing", "Arms Trade"],
+      "keywords": [
+        "weapons",
+        "arms",
+        "defense contractor",
+        "military equipment"
+      ],
+      "notes": "Requires case-by-case evaluation based on intended use and customer"
+    },
+    "conventional_media": {
+      "description": "Media promoting un-Islamic content",
+      "prohibited": false,
+      "prohibited_context": true,
+      "reason": "Media promoting immorality or un-Islamic values",
+      "sectors": [
+        "Broadcasting (content-dependent)",
+        "Publishing (content-dependent)"
+      ],
+      "keywords": ["adult content", "immoral content"],
+      "notes": "Requires review of content and programming"
+    }
+  },
+  "revenue_thresholds": {
+    "description": "Maximum permissible revenue from non-compliant sources",
+    "non_compliant_revenue_threshold": 0.05,
+    "threshold_percentage": "5%",
+    "explanation": "If non-compliant revenue exceeds 5% of total revenue, the stock is not Sharia-compliant",
+    "purification_required": "If non-compliant revenue is ≤ 5%, the stock may be permissible but requires income purification"
+  },
+  "notes": [
+    "This list is based on AAOIFI Sharia standards",
+    "Different Islamic scholars may have varying interpretations",
+    "Context and percentage of involvement matter",
+    "When in doubt, consult qualified Islamic scholars",
+    "Business activities should be evaluated holistically"
+  ]
+}

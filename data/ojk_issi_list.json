@@ -1,0 +1,297 @@
+{
+  "updated_date": "2024-11-30",
+  "source": "OJK (Otoritas Jasa Keuangan)",
+  "list_name": "Daftar Efek Syariah (DES)",
+  "description": "Daftar saham syariah yang tercatat di indeks ISSI, JII70, dan JII berdasarkan keputusan OJK",
+  "index_definitions": {
+    "ISSI": "Indeks Saham Syariah Indonesia — seluruh saham syariah yang tercatat di BEI",
+    "JII70": "Jakarta Islamic Index 70 — 70 saham syariah paling likuid",
+    "JII": "Jakarta Islamic Index — 30 saham syariah paling likuid"
+  },
+  "total_stocks": 25,
+  "stocks": [
+    {
+      "ticker": "TLKM",
+      "name": "Telkom Indonesia Tbk",
+      "sector": "Infrastructure",
+      "subsector": "Telecommunications",
+      "date_added": "2020-01-15",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Telekomunikasi — syariah"
+    },
+    {
+      "ticker": "ASII",
+      "name": "Astra International Tbk",
+      "sector": "Consumer Cyclicals",
+      "subsector": "Automotive and Components",
+      "date_added": "2019-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Otomotif & komponen diversifikasi"
+    },
+    {
+      "ticker": "UNVR",
+      "name": "Unilever Indonesia Tbk",
+      "sector": "Consumer Non-Cyclicals",
+      "subsector": "Consumer Goods",
+      "date_added": "2018-11-10",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Barang konsumsi"
+    },
+    {
+      "ticker": "ICBP",
+      "name": "Indofood CBP Sukses Makmur Tbk",
+      "sector": "Consumer Non-Cyclicals",
+      "subsector": "Food and Beverage",
+      "date_added": "2019-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Makanan & minuman"
+    },
+    {
+      "ticker": "INDF",
+      "name": "Indofood Sukses Makmur Tbk",
+      "sector": "Consumer Non-Cyclicals",
+      "subsector": "Food and Beverage",
+      "date_added": "2019-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Manufaktur makanan terpadu"
+    },
+    {
+      "ticker": "KLBF",
+      "name": "Kalbe Farma Tbk",
+      "sector": "Healthcare",
+      "subsector": "Pharmaceuticals",
+      "date_added": "2018-11-10",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Farmasi"
+    },
+    {
+      "ticker": "EXCL",
+      "name": "XL Axiata Tbk",
+      "sector": "Infrastructure",
+      "subsector": "Telecommunications",
+      "date_added": "2020-05-15",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Telekomunikasi seluler"
+    },
+    {
+      "ticker": "MYOR",
+      "name": "Mayora Indah Tbk",
+      "sector": "Consumer Non-Cyclicals",
+      "subsector": "Food and Beverage",
+      "date_added": "2019-11-20",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Manufaktur makanan & minuman"
+    },
+    {
+      "ticker": "PTBA",
+      "name": "Bukit Asam Tbk",
+      "sector": "Energy",
+      "subsector": "Coal Mining",
+      "date_added": "2018-05-15",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Pertambangan batubara"
+    },
+    {
+      "ticker": "SMGR",
+      "name": "Semen Indonesia Tbk",
+      "sector": "Basic Materials",
+      "subsector": "Cement",
+      "date_added": "2019-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Semen & bahan bangunan"
+    },
+    {
+      "ticker": "ANTM",
+      "name": "Aneka Tambang Tbk",
+      "sector": "Basic Materials",
+      "subsector": "Mining - Diversified",
+      "date_added": "2019-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Pertambangan diversifikasi"
+    },
+    {
+      "ticker": "INCO",
+      "name": "Vale Indonesia Tbk",
+      "sector": "Basic Materials",
+      "subsector": "Mining - Nickel",
+      "date_added": "2019-11-20",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Pertambangan nikel"
+    },
+    {
+      "ticker": "CPIN",
+      "name": "Charoen Pokphand Indonesia Tbk",
+      "sector": "Consumer Non-Cyclicals",
+      "subsector": "Food and Beverage",
+      "date_added": "2020-05-15",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Agrikultur & pakan ternak"
+    },
+    {
+      "ticker": "MDKA",
+      "name": "Merdeka Copper Gold Tbk",
+      "sector": "Basic Materials",
+      "subsector": "Mining - Gold",
+      "date_added": "2021-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Pertambangan emas & tembaga"
+    },
+    {
+      "ticker": "ACES",
+      "name": "Ace Hardware Indonesia Tbk",
+      "sector": "Consumer Cyclicals",
+      "subsector": "Retail",
+      "date_added": "2020-05-15",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Ritel peralatan rumah tangga"
+    },
+    {
+      "ticker": "ADRO",
+      "name": "Adaro Energy Indonesia Tbk",
+      "sector": "Energy",
+      "subsector": "Coal Mining",
+      "date_added": "2019-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": true,
+      "notes": "Pertambangan batubara & energi"
+    },
+    {
+      "ticker": "BRPT",
+      "name": "Barito Pacific Tbk",
+      "sector": "Basic Materials",
+      "subsector": "Petrochemicals",
+      "date_added": "2020-11-20",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Petrokimia"
+    },
+    {
+      "ticker": "JPFA",
+      "name": "Japfa Comfeed Indonesia Tbk",
+      "sector": "Consumer Non-Cyclicals",
+      "subsector": "Food and Beverage",
+      "date_added": "2020-05-15",
+      "issi": true,
+      "jii70": false,
+      "jii": false,
+      "notes": "Pakan ternak & peternakan"
+    },
+    {
+      "ticker": "SCMA",
+      "name": "Surya Citra Media Tbk",
+      "sector": "Consumer Cyclicals",
+      "subsector": "Media & Entertainment",
+      "date_added": "2019-11-20",
+      "issi": true,
+      "jii70": false,
+      "jii": false,
+      "notes": "Media televisi"
+    },
+    {
+      "ticker": "PGAS",
+      "name": "Perusahaan Gas Negara Tbk",
+      "sector": "Energy",
+      "subsector": "Oil & Gas",
+      "date_added": "2019-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Distribusi gas alam"
+    },
+    {
+      "ticker": "TPIA",
+      "name": "Chandra Asri Petrochemical Tbk",
+      "sector": "Basic Materials",
+      "subsector": "Petrochemicals",
+      "date_added": "2020-05-15",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Petrokimia"
+    },
+    {
+      "ticker": "ERAA",
+      "name": "Erajaya Swasembada Tbk",
+      "sector": "Consumer Cyclicals",
+      "subsector": "Retail",
+      "date_added": "2020-11-20",
+      "issi": true,
+      "jii70": false,
+      "jii": false,
+      "notes": "Ritel elektronik"
+    },
+    {
+      "ticker": "INKP",
+      "name": "Indah Kiat Pulp & Paper Tbk",
+      "sector": "Basic Materials",
+      "subsector": "Pulp & Paper",
+      "date_added": "2020-05-15",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Pulp & kertas"
+    },
+    {
+      "ticker": "TOWR",
+      "name": "Sarana Menara Nusantara Tbk",
+      "sector": "Infrastructure",
+      "subsector": "Telecommunications Tower",
+      "date_added": "2021-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Menara telekomunikasi"
+    },
+    {
+      "ticker": "TBIG",
+      "name": "Tower Bersama Infrastructure Tbk",
+      "sector": "Infrastructure",
+      "subsector": "Telecommunications Tower",
+      "date_added": "2021-05-20",
+      "issi": true,
+      "jii70": true,
+      "jii": false,
+      "notes": "Infrastruktur menara telekomunikasi"
+    }
+  ],
+  "disclaimer": "Ini adalah daftar sampel/demo. Untuk daftar resmi dan terkini, kunjungi https://www.ojk.go.id atau https://www.idx.co.id. Daftar ISSI aktual berisi ratusan saham dan diperbarui dua kali setahun (Mei dan November).",
+  "notes": [
+    "Daftar ISSI diperbarui dua kali setahun oleh OJK",
+    "Pencantuman di ISSI tidak menjamin kepatuhan syariah permanen",
+    "Perusahaan dapat dikeluarkan jika gagal memenuhi kriteria",
+    "Skrining tambahan diperlukan untuk keputusan investasi individual",
+    "Konsultasikan dengan ulama untuk kasus-kasus tertentu"
+  ]
+}

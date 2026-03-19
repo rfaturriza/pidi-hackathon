@@ -1,0 +1,172 @@
+{
+  "version": "1.0",
+  "description": "Mapping of IDX (Indonesia Stock Exchange) sectors to Sharia compliance categories",
+  "last_updated": "2024-11-30",
+  "sectors": [
+    {
+      "idx_sector": "Energy",
+      "idx_subsectors": ["Oil and Gas", "Coal Mining", "Renewable Energy"],
+      "sharia_category": "generally_permissible",
+      "notes": "Energy sector is generally permissible unless involved in prohibited activities",
+      "considerations": [
+        "Check debt ratios",
+        "Ensure no significant interest income",
+        "Consider environmental impact (maqasid al-shariah)"
+      ]
+    },
+    {
+      "idx_sector": "Basic Materials",
+      "idx_subsectors": [
+        "Chemicals",
+        "Mining",
+        "Metal and Mineral",
+        "Pulp and Paper"
+      ],
+      "sharia_category": "generally_permissible",
+      "notes": "Basic materials are generally permissible",
+      "considerations": [
+        "Check for alcohol or prohibited substance production",
+        "Review environmental compliance"
+      ]
+    },
+    {
+      "idx_sector": "Industrials",
+      "idx_subsectors": [
+        "Construction",
+        "Machinery",
+        "Automotive",
+        "Transportation"
+      ],
+      "sharia_category": "generally_permissible",
+      "notes": "Industrial sector is generally permissible",
+      "considerations": [
+        "Check for weapons manufacturing",
+        "Review business practices"
+      ]
+    },
+    {
+      "idx_sector": "Consumer Non-Cyclicals",
+      "idx_subsectors": [
+        "Food and Beverage",
+        "Pharmaceuticals",
+        "Personal Care",
+        "Household Goods"
+      ],
+      "sharia_category": "requires_screening",
+      "notes": "Requires careful screening",
+      "considerations": [
+        "Check for alcohol production",
+        "Verify halal certification for food products",
+        "Review pharmaceutical ingredients",
+        "Check for pork-related products"
+      ]
+    },
+    {
+      "idx_sector": "Consumer Cyclicals",
+      "idx_subsectors": [
+        "Retail",
+        "Automotive",
+        "Leisure",
+        "Media",
+        "Property and Real Estate"
+      ],
+      "sharia_category": "requires_screening",
+      "notes": "Requires screening based on business model",
+      "considerations": [
+        "Check retail products sold",
+        "Review media content",
+        "Verify property rental practices (no interest-based)",
+        "Check leisure activities (no gambling/adult entertainment)"
+      ]
+    },
+    {
+      "idx_sector": "Healthcare",
+      "idx_subsectors": [
+        "Pharmaceuticals",
+        "Healthcare Facilities",
+        "Medical Equipment"
+      ],
+      "sharia_category": "generally_permissible",
+      "notes": "Healthcare is encouraged in Islam",
+      "considerations": [
+        "Check pharmaceutical ingredients",
+        "Review medical procedures offered",
+        "Ensure no prohibited treatments"
+      ]
+    },
+    {
+      "idx_sector": "Financial Services",
+      "idx_subsectors": [
+        "Banks",
+        "Insurance",
+        "Securities",
+        "Financial Institutions"
+      ],
+      "sharia_category": "requires_strict_screening",
+      "notes": "Most conventional financial services are not permissible",
+      "considerations": [
+        "Conventional banks: NOT PERMISSIBLE",
+        "Islamic banks (Bank Syariah): PERMISSIBLE",
+        "Conventional insurance: NOT PERMISSIBLE",
+        "Takaful (Islamic insurance): PERMISSIBLE",
+        "Check if institution operates on Sharia principles"
+      ]
+    },
+    {
+      "idx_sector": "Technology",
+      "idx_subsectors": ["Software", "Hardware", "IT Services", "E-commerce"],
+      "sharia_category": "generally_permissible",
+      "notes": "Technology sector is generally permissible",
+      "considerations": [
+        "Check products/services offered",
+        "Ensure no adult content/gambling platforms",
+        "Review business model (no interest-based financing)"
+      ]
+    },
+    {
+      "idx_sector": "Telecommunications",
+      "idx_subsectors": ["Telecommunications"],
+      "sharia_category": "generally_permissible",
+      "notes": "Telecommunications services are permissible",
+      "considerations": [
+        "Check for premium services (no gambling/adult content)",
+        "Review debt levels"
+      ]
+    },
+    {
+      "idx_sector": "Infrastructure",
+      "idx_subsectors": ["Utilities", "Transportation", "Construction"],
+      "sharia_category": "generally_permissible",
+      "notes": "Infrastructure is generally permissible and beneficial",
+      "considerations": [
+        "Check financing methods",
+        "Review debt ratios",
+        "Consider social benefit (maslahah)"
+      ]
+    },
+    {
+      "idx_sector": "Transportation",
+      "idx_subsectors": ["Airlines", "Shipping", "Logistics"],
+      "sharia_category": "generally_permissible",
+      "notes": "Transportation services are permissible",
+      "considerations": [
+        "Check cargo (no prohibited goods)",
+        "Review financing structure",
+        "Check debt ratios"
+      ]
+    }
+  ],
+  "sharia_categories_explanation": {
+    "generally_permissible": "Business activities are inherently permissible, but financial ratios must still be checked",
+    "requires_screening": "Business activities need careful review to ensure no prohibited elements",
+    "requires_strict_screening": "High risk of non-compliance, requires thorough investigation",
+    "not_permissible": "Core business activities are prohibited in Islam"
+  },
+  "notes": [
+    "This mapping is based on general Sharia principles and AAOIFI standards",
+    "Individual company screening is still required",
+    "Sector classification alone does not determine compliance",
+    "Financial ratios must be checked for all companies",
+    "Consult Islamic scholars for complex cases"
+  ]
+}
